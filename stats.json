@@ -1,36 +1,36 @@
 {
-  "generatedAt": "2026-12-03T02:07:34.420Z",
+  "generatedAt": "2026-12-04T04:11:19.970Z",
   "sources": [
     {
       "id": "dshopen",
       "url": "https://dshopen.org/index.json",
       "ok": true,
-      "plugins": 1562,
-      "ms": 859
+      "plugins": 1589,
+      "ms": 1793
     },
     {
       "id": "npm-catalog",
       "url": "https://cdn.jsdelivr.net/npm/dsh-plugin-catalog/index.json",
       "ok": true,
-      "plugins": 7513,
-      "ms": 134
+      "plugins": 7585,
+      "ms": 170
     },
     {
       "id": "plugin-health",
       "url": "https://easonmws.github.io/dsh-plugin-health/index.json",
       "ok": true,
       "plugins": 300,
-      "ms": 173
+      "ms": 234
     },
     {
       "id": "grok-bots",
       "url": "https://brokep.github.io/grok-bots-for-deepseek-harness/index.json",
       "ok": true,
       "plugins": 90,
-      "ms": 314
+      "ms": 181
     }
   ],
-  "plugins": 8195,
-  "versions": 8905,
-  "bytes": 10309881
+  "plugins": 8282,
+  "versions": 8966,
+  "bytes": 10391417
 }
